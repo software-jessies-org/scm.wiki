@@ -1,0 +1,1 @@
+[Our guide to writing good check-in comments](https://github.com/software-jessies-org/jessies/wiki/SCM)
